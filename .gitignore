@@ -1,0 +1,15 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+# Installed dependencies and build artifacts
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+# User-uploaded images and local data
+uploads/
+*.log
+.DS_Store
+.vscode/
